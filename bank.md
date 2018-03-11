@@ -101,7 +101,7 @@ def dfs(tree, index):
         return True
     return False
 
-dfs(tree.tree_, 0)
+dfs(model.tree_, 0)
 path.reverse()
 ```
 
@@ -112,8 +112,8 @@ feature_names = ['credit_amount', 'dependents', 'duration', 'education', 'expens
 
 constraints = []
 for index, sign in path:
-    feature = feature_names[tree.tree_.feature[index]]
-    threshold = tree.tree_.threshold[index]
+    feature = feature_names[model.tree_.feature[index]]
+    threshold = model.tree_.threshold[index]
     
     constraints.append((feature, sign, threshold))
 print('\n'.join(sorted(' '.join(map(str, item))
