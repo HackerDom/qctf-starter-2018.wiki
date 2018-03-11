@@ -19,5 +19,5 @@
 
 Чтобы майнить быстрее, нужно было написать любую свою реализацию этой функции, которая быстрее простого перебора. (На сервере для проверки использовался next_prime из библиотеки [gmpy2](http://gmpy2.readthedocs.io/en/latest/mpz.html)).
 
-P.S.
-Начать майнить с нескольких компьютеров на одной учётной записи - плохая идея. Сервер сделан [так](https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/browser-mining/tornado/handlers/TaskHandler.py), что подобные способы наоборот замедляют майнинг.
+_P.S._
+_Начать майнить с нескольких компьютеров на одной учётной записи - плохая идея. Сервер сделан [так](https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/browser-mining/tornado/handlers/TaskHandler.py), что подобные способы наоборот замедляют майнинг._
