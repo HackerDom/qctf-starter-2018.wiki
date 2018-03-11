@@ -21,7 +21,7 @@
 В условии дана ссылка на сайт (и его исходный код), где можно заполнить анкету для получения кредита и узнать процентную ставку, которую готов предоставить банк. Чем менее надёжным является клиент, тем больше риски банка и выше процентная ставка.
 
 <p align="center">
-  <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/bank/screenshots/homepage.png" width="600">
+  <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/editorial-resources/bank/homepage.png" width="600">
 </p>
 
 Проанализируем код сайта. Сперва введённая анкета преобразуется в словарь с числовыми значениями:
@@ -151,5 +151,5 @@ was_bankrupt < 0.5
 Для проверки можно сгенерировать словарь, где значения признаков подходят под эти условия, и убедиться, что модель предсказывает коэффициент 0.1 для такого словаря. Наконец, заполним анкету на сайте в соответствии с найденными условиями и получим флаг:
 
 <p align="center">
-  <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/bank/screenshots/flag.png" height="400">
+  <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/editorial-resources/bank/flag.png" height="400">
 </p>
