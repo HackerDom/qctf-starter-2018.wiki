@@ -44,7 +44,7 @@
 </p>
 Сайт распаковал для нас архив и сохранил файлы из него для дальнейшего скачивания. Запомним это, а пока поизучаем механику работы сайта. Загруженные нами файлы можно скачивать и удалять. Причем параметром для этих операций является абсолютный путь до файла:
 
-```
+```html
 <form action="/download" id="download_form_1">
   <input type="hidden" name="path" value="/var/user_data/nitwnkldhu/iyvgluhj/image.jpg"/>
 </form>
@@ -52,7 +52,7 @@
 
 Такой путь есть и у секретного файла:
 
-```
+```html
 <form action="/download" id="download_form_4">
   <input type="hidden" name="path" value="/var/user_data/nitwnkldhu/admin/secret.txt"/>
 </form>
