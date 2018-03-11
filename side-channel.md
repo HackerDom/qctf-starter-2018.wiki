@@ -20,7 +20,7 @@
 В условии дана ссылка на сайт с системой аутентификации и её исходный код. Для входа система требует написать пароль с помощью рукописного ввода (мышкой):
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HackerDom/qctf-starter-2018/master/tasks/bank/screenshots/homepage.png?token=AIV_j_zXcsOWWjHTBDBLiyV9FXaK9EtVks5arjfQwA%3D%3D" width="600">
+  <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/editorial-resources/side-channel/homepage.png" width="600">
 </p>
 
 Проанализируем код системы. Строка в начале файла подсказывает, что пароль состоит из 10 цифр:
@@ -72,7 +72,9 @@ return jsonify({'status': status, 'elapsed_ms': elapsed_ms})
 
 3. _(не обязательно)_ В качестве последней цифры (самой правой связной области) можно было отправлять большой чёрный квадрат:
 
-    Картинка
+    <p align="center">
+      <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/editorial-resources/side-channel/bruteforce-step.png" width="600">
+    </p>
 
     Оказывается, дольше всего при распознавании цифры работает поиск в ширину, который ищет её границы (вероятно, это связано с тем, что большой объём пикселей обрабатывается в циклах на медленном языке Python). Если все цифры, кроме последней, верны, сервер запустит поиск в ширину для большой связной области, который замедлит генерацию ответа на примерно 0,9 секунд!
 
