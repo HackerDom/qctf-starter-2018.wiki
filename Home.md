@@ -26,7 +26,7 @@
 
 ### Web
 * **100** [Исполнительного директора Notemaster подозревают в передаче конфиденциальной информации конкурентам](/HackerDom/qctf-starter-2017/wiki/email-confirmations) (email-confirmations)
-* **150** [Взломан сайт Dementia Software](https://github.com/HackerDom/qctf-starter-2017/wiki/) (permanent-302)
+* **150** [Взломан сайт Dementia Software](https://github.com/HackerDom/qctf-starter-2017/wiki/permanent-302) (permanent-302)
 * **200** [Учёный обнаружил сигналы из космоса](https://github.com/HackerDom/qctf-starter-2017/wiki/make-some-noise) (make-some-noise)
 * **450** [Задержаны мошенники, уговаривавшие пенсионеров покупать биткоины](https://github.com/HackerDom/qctf-starter-2017/wiki/symlink-archive) (symlink-archive)
 * **800** [Правительство Курляндии потратило 1 млрд долларов на разработку системы аутентификации](https://github.com/HackerDom/qctf-starter-2017/wiki/side-channel) (side-channel)
