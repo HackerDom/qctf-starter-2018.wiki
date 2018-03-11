@@ -25,3 +25,4 @@
 Остаётся просто посмотреть на картинку.
 
 Посмотреть на пример решателя можно [здесь](https://github.com/HackerDom/qctf-starter-2018/blob/master/solutions/minecrypt/solver.py).
+А [тут](https://github.com/HackerDom/qctf-starter-2018/blob/master/solutions/minecrypt/lib.py) оригинал "потерянной" библиотеки.
