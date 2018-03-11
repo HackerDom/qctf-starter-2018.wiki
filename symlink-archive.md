@@ -24,6 +24,7 @@
 <p align="center">
   <img src="https://github.com/HackerDom/qctf-starter-2018/blob/master/editorial-resources/symlink-archive/homepage.png">
 </p>
+
 При входе на сайт мы видим единственный файл под названием `secret.txt` загруженный пользователем `admin` и предложение загрузить дополнительные файлы или архив в формате tar. Вероятно, в этом файле `secret.txt` и лежит флаг.
 
 Попробуем что-нибудь загрузить:
