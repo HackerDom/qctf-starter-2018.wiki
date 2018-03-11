@@ -1,4 +1,4 @@
-## Разборы заданий
+# Разборы заданий
 
 ### Crypto
 * **300** [Разработчики WriteOnn опубликовали код криптографического модуля](/HackerDom/qctf-starter-2017/wiki/cyclic-one-time-pad) (cyclic-one-time-pad)
