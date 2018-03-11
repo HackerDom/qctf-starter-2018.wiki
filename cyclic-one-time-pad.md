@@ -34,15 +34,15 @@ Oднако дешифровка недоступна.
 </p>
 
 Также на сайте можно прочитать исходный код алгоритма, использующегося для шифрования:
-```
+```python
 class Cipher:
     def __init__(self, key, seed):
         self.key = key
         self.seed = seed
 
     def encrypt(self, data):
-        if len(data) &gt; len(self.key):
-            raise Exception(&quot;Can encrypt only blocks which are no longer than key length&quot;)
+        if len(data) > len(self.key):
+            raise Exception("Can encrypt only blocks which are no longer than key length")
         data = [x ^ y for (x, y) in zip(data, self.key)]
         random.seed(self.seed)
         random.shuffle(data)
@@ -50,8 +50,8 @@ class Cipher:
         return bytes(data)
 
     def decrypt(self, data):
-        if len(data) &gt; len(self.key):
-            raise Exception(&quot;Can decrypt only blocks which are no longer than key length&quot;)
+        if len(data) > len(self.key):
+            raise Exception("Can decrypt only blocks which are no longer than key length")
         data = [x ^ y for (x, y) in zip(data, self.key)]
         perm = list(range(len(data)))
         random.seed(self.seed)
@@ -100,7 +100,7 @@ class Cipher:
 
 Сделать это можно с помощью простого кода на python:
 
-```
+```python
 import requests
 import base64
 import re
