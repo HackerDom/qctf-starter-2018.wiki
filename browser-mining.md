@@ -15,7 +15,7 @@
 
 ## Решение
 
-После регистрации попадаем на старницу с кнопкой "Start mining!". Он выполняет код из обфусцированного [miner.js](https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/browser-mining/tornado/static/js/miner.js). После [деобфускации](https://github.com/HackerDom/qctf-starter-2018/blob/master/solutions/browser-mining/miner_plain.js) не сложно понять, что наш код считает первое простое число, которое больше аргумента. Делает он это перебором до корня. 
+После регистрации попадаем на страницу с кнопкой "Start mining!". На странице выполняется код из [обфусцированного](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%84%D1%83%D1%81%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)) [miner.js](https://github.com/HackerDom/qctf-starter-2018/blob/master/tasks/browser-mining/tornado/static/js/miner.js). После [деобфускации](https://github.com/HackerDom/qctf-starter-2018/blob/master/solutions/browser-mining/miner_plain.js) несложно понять, что код вычисляет первое простое число, большее аргумента. Делает он это перебором до корня.
 
 Чтобы майнить быстрее, нужно было написать любую свою реализацию этой функции, которая быстрее простого перебора. (На сервере для проверки использовался next_prime из библиотеки [gmpy2](http://gmpy2.readthedocs.io/en/latest/mpz.html)).
 
