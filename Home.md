@@ -14,8 +14,8 @@
 * **400** [Эксперты считают интернет-мемы способом незаметной передачи информации](https://github.com/HackerDom/qctf-starter-2017/wiki/cats-vs-dogs) (cats-vs-dogs)
 
 ### Pwn
-* **400** [Пассажиры. Часть первая](/HackerDom/qctf-starter-2017/wiki/passengers-1) (passengers-1)
-* **800** [Пассажиры. Часть вторая](https://github.com/HackerDom/qctf-starter-2017/wiki/passengers-2) (passengers-2)
+* **400** [Spacebury Craft набирает экипаж для полёта в космос](/HackerDom/qctf-starter-2017/wiki/passengers-1) (passengers-1)
+* **800** [Система регистрации Spacebury Craft, возможно, содержит уязвимости](https://github.com/HackerDom/qctf-starter-2017/wiki/passengers-2) (passengers-2)
 
 ### Reverse
 * **150** [Сервера Министерства обороны Курляндии были взломаны](/HackerDom/qctf-starter-2017/wiki/getflagchar) (getflagchar)
